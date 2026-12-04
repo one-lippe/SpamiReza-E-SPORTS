@@ -2168,7 +2168,7 @@
     },
     "ad2d98e7bfea": {
       "id": "ad2d98e7bfea",
-      "state": "preparation",
+      "state": "inWar",
       "teamSize": 5,
       "adversario": "TT.turk",
       "prep": "20261203T134728.000Z",
@@ -2189,9 +2189,18 @@
           "tag": "#R0GVR0RRG",
           "th": 15,
           "pos": 2,
-          "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            },
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
+          "def_estrelas": 3,
+          "def_destr": 100
         },
         {
           "nome": "SR • C∆mbUri",
@@ -2199,8 +2208,8 @@
           "th": 14,
           "pos": 3,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null
+          "def_estrelas": 3,
+          "def_destr": 100
         },
         {
           "nome": "SR • PBalestra",
@@ -2208,8 +2217,8 @@
           "th": 12,
           "pos": 4,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null
+          "def_estrelas": 3,
+          "def_destr": 100
         },
         {
           "nome": "nesquick",
@@ -2217,8 +2226,8 @@
           "th": 11,
           "pos": 5,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null
+          "def_estrelas": 3,
+          "def_destr": 100
         }
       ],
       "resultado": null
