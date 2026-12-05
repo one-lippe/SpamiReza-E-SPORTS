@@ -2168,7 +2168,7 @@
     },
     "ad2d98e7bfea": {
       "id": "ad2d98e7bfea",
-      "state": "inWar",
+      "state": "warEnded",
       "teamSize": 5,
       "adversario": "TT.turk",
       "prep": "20261203T134728.000Z",
@@ -2248,7 +2248,7 @@
           "def_destr": 100
         }
       ],
-      "resultado": null
+      "resultado": "v"
     }
   }
 }
