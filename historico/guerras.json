@@ -2207,7 +2207,16 @@
           "tag": "#QVCJGJU8G",
           "th": 14,
           "pos": 3,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            },
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100
         },
@@ -2216,7 +2225,16 @@
           "tag": "#GCJYYLLG8",
           "th": 12,
           "pos": 4,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 84
+            },
+            {
+              "estrelas": 1,
+              "destr": 65
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100
         },
