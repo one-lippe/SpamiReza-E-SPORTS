@@ -2306,6 +2306,63 @@
         }
       ],
       "resultado": null
+    },
+    "e6efd8f77c89": {
+      "id": "e6efd8f77c89",
+      "state": "preparation",
+      "teamSize": 5,
+      "adversario": "Danger Squad",
+      "prep": "20261208T031136.000Z",
+      "inicio": "20261209T024423.000Z",
+      "fim": "20261210T024423.000Z",
+      "membros": [
+        {
+          "nome": "RoDrIgOo",
+          "tag": "#220G20QP0",
+          "th": 15,
+          "pos": 1,
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null
+        },
+        {
+          "nome": "SR • JON SNOW 3",
+          "tag": "#R0GVR0RRG",
+          "th": 15,
+          "pos": 2,
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null
+        },
+        {
+          "nome": "SR • C∆mbUri",
+          "tag": "#QVCJGJU8G",
+          "th": 14,
+          "pos": 3,
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null
+        },
+        {
+          "nome": "SR • PBalestra",
+          "tag": "#GCJYYLLG8",
+          "th": 12,
+          "pos": 4,
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null
+        },
+        {
+          "nome": "nesquick",
+          "tag": "#29RJY0RLU",
+          "th": 11,
+          "pos": 5,
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null
+        }
+      ],
+      "resultado": null
     }
   }
 }
